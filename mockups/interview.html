@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your interview · Clearview</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="setup.html" aria-label="Clearview home">
+      <span class="brand-mark" aria-hidden="true">c</span>
+      <span>clearview</span>
+    </a>
+    <a class="quiet-link" href="setup.html">End session</a>
+  </header>
+
+  <main class="page-shell interview-shell">
+    <div class="interview-topline">
+      <div>
+        <p class="eyebrow">PYTHON DICTIONARIES <span class="topic-divider">·</span> MEDIUM</p>
+        <h1>Your practice interview</h1>
+      </div>
+      <span class="step-count">03 <span>/ 06</span></span>
+    </div>
+
+    <div class="progress-track" role="img" aria-label="Question 3 of 6">
+      <span class="progress-fill"></span>
+    </div>
+    <p class="question-status">Question 3 of 6 <span>·</span> Take your time</p>
+
+    <section class="card conversation" aria-label="Interview conversation">
+      <div class="message interviewer-message">
+        <div class="avatar interviewer-avatar" aria-hidden="true">c</div>
+        <div class="message-body">
+          <p class="message-label">YOUR INTERVIEWER <span>10:14</span></p>
+          <div class="bubble interviewer-bubble">
+            <p>Nice explanation of how dictionaries use keys to look up values. You mentioned hashing, too.</p>
+            <p>What happens if two different keys produce the same hash? How does Python handle that collision?</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="message candidate-message">
+        <div class="message-body">
+          <p class="message-label">YOU <span>10:15</span></p>
+          <div class="bubble candidate-bubble">
+            <p>Python checks whether the keys are equal. If they aren’t, it looks for another available slot in the table, so both entries can still be stored.</p>
+          </div>
+        </div>
+        <div class="avatar candidate-avatar" aria-hidden="true">J</div>
+      </div>
+
+      <div class="message interviewer-message">
+        <div class="avatar interviewer-avatar" aria-hidden="true">c</div>
+        <div class="message-body">
+          <p class="message-label">YOUR INTERVIEWER <span>10:15</span></p>
+          <div class="bubble interviewer-bubble">
+            <p>That’s a solid answer—you covered both the equality check and finding another slot. One more detail: what property must a key have so it can be used in a dictionary?</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="reply-box" action="#">
+        <label class="visually-hidden" for="answer">Write your answer</label>
+        <textarea id="answer" name="answer" rows="3" placeholder="Write your answer here..."></textarea>
+        <div class="reply-footer">
+          <span>Speak naturally. This is a space to learn.</span>
+          <button class="button button-primary" type="button">Send answer <span aria-hidden="true">↑</span></button>
+        </div>
+      </form>
+    </section>
+    <p class="privacy-note"><span aria-hidden="true">✳</span> There’s no timer. Think it through at your own pace.</p>
+  </main>
+</body>
+</html>

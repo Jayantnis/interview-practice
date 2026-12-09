@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f5">
+  <title>AI Interview Coach · Clearview</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" id="home-link" aria-label="Clearview home">
+      <span class="brand-mark" aria-hidden="true">c</span>
+      <span>clearview</span>
+    </a>
+    <span class="header-note" id="header-note">Your practice space</span>
+  </header>
+
+  <div class="page-shell">
+    <div class="error-banner" id="error-banner" role="alert" aria-live="assertive" tabindex="-1" hidden></div>
+
+    <main>
+      <section class="screen" id="setup-screen" aria-labelledby="setup-title">
+        <div class="intro">
+          <p class="eyebrow">A LITTLE PRACTICE GOES A LONG WAY</p>
+          <h1>Interview prep,<br>without the pressure.</h1>
+          <p class="intro-copy">A thoughtful practice interview helps you find your rhythm. Pick a topic and we’ll take it one question at a time.</p>
+        </div>
+
+        <div class="card setup-card">
+          <div class="card-heading">
+            <div>
+              <p class="eyebrow">BEFORE WE BEGIN</p>
+              <h2 id="setup-title">Set up your session</h2>
+            </div>
+            <span class="step-count">01 <span>/ 03</span></span>
+          </div>
+
+          <form id="setup-form" novalidate>
+            <label for="topic">What would you like to practice?</label>
+            <input id="topic" name="topic" type="text" minlength="1" maxlength="80" placeholder="e.g. Python dictionaries" required>
+            <p class="field-hint">Choose a skill, concept, or interview topic.</p>
+
+            <fieldset>
+              <legend>Choose a difficulty</legend>
+              <div class="difficulty-options">
+                <label class="difficulty-option">
+                  <input type="radio" name="difficulty" value="Easy">
+                  <span class="difficulty-content"><strong>Easy</strong><small>Build your confidence</small></span>
+                </label>
+                <label class="difficulty-option">
+                  <input type="radio" name="difficulty" value="Medium" checked>
+                  <span class="difficulty-content"><strong>Medium</strong><small>A comfortable challenge</small></span>
+                </label>
+                <label class="difficulty-option">
+                  <input type="radio" name="difficulty" value="Hard">
+                  <span class="difficulty-content"><strong>Hard</strong><small>Stretch your thinking</small></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="session-note">
+              <span class="note-icon" aria-hidden="true">✳</span>
+              <p><strong>About 5 minutes</strong><br>Your practice round has 3 questions and a short report at the end.</p>
+            </div>
+            <button class="button button-primary button-full" id="start-button" type="submit">Start practicing <span aria-hidden="true">→</span></button>
+          </form>
+        </div>
+
+        <p class="privacy-note"><span aria-hidden="true">◇</span> Your practice is for learning. Take a breath and do your best.</p>
+      </section>
+
+      <section class="screen" id="interview-screen" aria-labelledby="interview-title" hidden>
+        <div class="interview-topline">
+          <div>
+            <p class="eyebrow" id="interview-context">YOUR PRACTICE SESSION</p>
+            <h1 id="interview-title">Your practice interview</h1>
+          </div>
+          <span class="step-count" id="question-count">01 <span>/ 03</span></span>
+        </div>
+
+        <div class="progress-track" role="img" id="progress-indicator" aria-label="Question 1 of 3">
+          <span class="progress-fill" id="progress-fill"></span>
+        </div>
+        <p class="question-status" id="question-status">Question 1 of 3 <span>·</span> Take your time</p>
+
+        <div class="card conversation">
+          <div class="messages" id="messages" aria-live="polite"></div>
+          <form class="reply-box" id="answer-form" novalidate>
+            <label class="visually-hidden" for="answer">Write your answer</label>
+            <textarea id="answer" name="answer" rows="3" maxlength="4000" placeholder="Write your answer here..." required></textarea>
+            <div class="reply-footer">
+              <span>Speak naturally. This is a space to learn.</span>
+              <button class="button button-primary" id="send-button" type="submit">Send answer <span aria-hidden="true">↑</span></button>
+            </div>
+          </form>
+        </div>
+        <p class="privacy-note"><span aria-hidden="true">✳</span> There’s no timer. Think it through at your own pace.</p>
+      </section>
+
+      <section class="screen finish-screen" id="finished-screen" aria-labelledby="finished-title" hidden>
+        <div class="card finish-card">
+          <span class="finish-mark" aria-hidden="true">✓</span>
+          <p class="eyebrow">PRACTICE COMPLETE</p>
+          <h1 id="finished-title">You made it through.</h1>
+          <p class="intro-copy" id="finished-summary">You answered all 3 questions. Take a moment to see what went well and what to practice next.</p>
+          <div class="finish-detail">
+            <span id="finished-topic">Topic</span>
+            <span id="finished-difficulty">Medium difficulty</span>
+            <span>3 questions</span>
+          </div>
+          <button class="button button-primary button-full" id="show-report-button" type="button">View your report <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="screen" id="report-screen" aria-labelledby="report-title" hidden>
+        <div class="report-intro">
+          <p class="eyebrow" id="report-context">YOUR PRACTICE REPORT</p>
+          <h1 id="report-title">You showed up.<br>That’s a great start.</h1>
+          <p class="intro-copy">Here’s a little reflection on your interview. Use what’s helpful, and remember: every practice round is progress.</p>
+        </div>
+
+        <div class="card score-card">
+          <div class="score-main">
+            <div class="score-number">82<span>/100</span></div>
+            <div>
+              <p class="eyebrow">OVERALL SCORE</p>
+              <span class="verdict">Pass</span>
+            </div>
+          </div>
+          <p class="score-message">You have a strong grasp of the fundamentals. Keep practicing how you explain the details.</p>
+          <div class="score-meta">
+            <span id="report-difficulty">Medium difficulty</span>
+            <span>3 questions</span>
+          </div>
+        </div>
+
+        <div class="report-grid">
+          <section class="card report-card">
+            <div class="report-card-heading">
+              <span class="report-icon strength-icon" aria-hidden="true">↗</span>
+              <h2>What went well</h2>
+            </div>
+            <ul class="report-list">
+              <li>Explained key ideas clearly and accurately.</li>
+              <li>Connected concepts to practical examples.</li>
+              <li>Worked through each question with good reasoning.</li>
+            </ul>
+          </section>
+
+          <section class="card report-card">
+            <div class="report-card-heading">
+              <span class="report-icon improve-icon" aria-hidden="true">◎</span>
+              <h2>Things to improve</h2>
+            </div>
+            <ul class="report-list">
+              <li>Be more specific when describing how concepts work.</li>
+              <li>Pause to define important terms before using them.</li>
+              <li>Use a quick example to make abstract ideas easier to follow.</li>
+            </ul>
+          </section>
+        </div>
+
+        <section class="card report-card revise-card">
+          <div class="report-card-heading">
+            <span class="report-icon revise-icon" aria-hidden="true">✳</span>
+            <div>
+              <h2>Good topics to revisit</h2>
+              <p class="section-subtitle">A few ideas worth a second look</p>
+            </div>
+          </div>
+          <div class="topic-chips">
+            <span>Core concepts</span>
+            <span>Common edge cases</span>
+            <span>Practical examples</span>
+          </div>
+        </section>
+
+        <div class="report-actions">
+          <button class="button button-primary" id="practice-again-button" type="button">Practice again <span aria-hidden="true">→</span></button>
+          <button class="text-button" id="review-button" type="button">Review your interview</button>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

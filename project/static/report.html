@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f5">
+  <title>Your interview report · Clearview</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-page="report">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Clearview home"><span class="brand-mark" aria-hidden="true">c</span> clearview</a>
+    <span class="header-note">Session complete</span>
+  </header>
+  <main class="page-shell report-shell">
+    <section class="report-intro">
+      <p class="eyebrow" id="report-topic">YOUR PRACTICE REPORT</p>
+      <h1>You showed up.<br>That’s a great start.</h1>
+      <p class="intro-copy">Here’s a little reflection on your interview. Use what’s helpful, and remember: every practice round is progress.</p>
+    </section>
+    <p class="error-message" id="report-error" role="alert" hidden></p>
+    <section class="card score-card" aria-label="Interview score">
+      <div class="score-main">
+        <div class="score-number"><span id="score">—</span><span class="score-total">/100</span></div>
+        <div><p class="eyebrow">OVERALL SCORE</p><span class="verdict" id="verdict">Report loading</span></div>
+      </div>
+      <p class="score-message" id="score-message">Your report will appear here when the interview is complete.</p>
+      <div class="score-meta"><span id="difficulty">— difficulty</span><span>6 questions</span></div>
+    </section>
+    <div class="report-grid">
+      <section class="card report-card">
+        <div class="report-card-heading"><span class="report-icon strength-icon" aria-hidden="true">↗</span><h2>What went well</h2></div>
+        <ul class="report-list" id="strengths"></ul>
+      </section>
+      <section class="card report-card">
+        <div class="report-card-heading"><span class="report-icon improve-icon" aria-hidden="true">◎</span><h2>Things to improve</h2></div>
+        <ul class="report-list" id="improvements"></ul>
+      </section>
+    </div>
+    <section class="card report-card revise-card">
+      <div class="report-card-heading"><span class="report-icon revise-icon" aria-hidden="true">✳</span><div><h2>Good topics to revisit</h2><p class="section-subtitle">A few ideas worth a second look</p></div></div>
+      <div class="topic-chips" id="topics-to-revise"></div>
+    </section>
+    <div class="report-actions"><a class="button button-primary" href="/">Practice again <span aria-hidden="true">→</span></a><a class="text-link" id="review-link" href="/interview">Review your interview</a></div>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

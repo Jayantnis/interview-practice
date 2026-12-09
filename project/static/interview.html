@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f5">
+  <title>Your interview · Clearview</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-page="interview">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Clearview home"><span class="brand-mark" aria-hidden="true">c</span> clearview</a>
+    <a class="quiet-link" href="/">End session</a>
+  </header>
+  <main class="page-shell interview-shell">
+    <div class="interview-topline">
+      <div><p class="eyebrow" id="interview-topic">YOUR PRACTICE SESSION</p><h1>Your practice interview</h1></div>
+      <span class="step-count" id="question-count">— <span>/ 06</span></span>
+    </div>
+    <div class="progress-track" role="img" aria-label="Interview progress"><span class="progress-fill" id="progress-fill"></span></div>
+    <p class="question-status" id="question-status">Getting your interview ready…</p>
+    <section class="card conversation" aria-label="Interview conversation">
+      <div class="messages" id="messages" aria-live="polite"></div>
+      <form class="reply-box" id="answer-form" hidden>
+        <label class="visually-hidden" for="answer">Write your answer</label>
+        <textarea id="answer" name="answer" rows="3" maxlength="4000" placeholder="Write your answer here..." required></textarea>
+        <div class="reply-footer">
+          <span>Speak naturally. This is a space to learn.</span>
+          <button class="button button-primary" id="send-button" type="submit">Send answer <span aria-hidden="true">↑</span></button>
+        </div>
+      </form>
+      <p class="error-message" id="interview-error" role="alert" hidden></p>
+      <a class="button button-primary report-link" id="report-link" href="/report" hidden>View your report <span aria-hidden="true">→</span></a>
+    </section>
+    <p class="privacy-note"><span aria-hidden="true">✳</span> There’s no timer. Think it through at your own pace.</p>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

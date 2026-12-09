@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f5">
+  <title>Practice interview · Clearview</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-page="setup">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Clearview home"><span class="brand-mark" aria-hidden="true">c</span> clearview</a>
+    <span class="header-note">Your practice space</span>
+  </header>
+  <main class="page-shell">
+    <section class="intro">
+      <p class="eyebrow">A LITTLE PRACTICE GOES A LONG WAY</p>
+      <h1>Interview prep,<br>without the pressure.</h1>
+      <p class="intro-copy">A thoughtful practice interview helps you find your rhythm. Pick a topic and we’ll take it one question at a time.</p>
+    </section>
+    <section class="card setup-card" aria-labelledby="setup-title">
+      <div class="card-heading">
+        <div><p class="eyebrow">BEFORE WE BEGIN</p><h2 id="setup-title">Set up your session</h2></div>
+        <span class="step-count">01 <span>/ 03</span></span>
+      </div>
+      <form id="setup-form">
+        <label for="topic">What would you like to practice?</label>
+        <input id="topic" name="topic" type="text" minlength="1" maxlength="80" placeholder="e.g. Python dictionaries" required>
+        <p class="field-hint">Choose a skill, concept, or interview topic.</p>
+        <fieldset>
+          <legend>Choose a difficulty</legend>
+          <div class="difficulty-options">
+            <label class="difficulty-option"><input type="radio" name="difficulty" value="Easy"><span class="difficulty-content"><strong>Easy</strong><small>Build your confidence</small></span></label>
+            <label class="difficulty-option"><input type="radio" name="difficulty" value="Medium" checked><span class="difficulty-content"><strong>Medium</strong><small>A comfortable challenge</small></span></label>
+            <label class="difficulty-option"><input type="radio" name="difficulty" value="Hard"><span class="difficulty-content"><strong>Hard</strong><small>Stretch your thinking</small></span></label>
+          </div>
+        </fieldset>
+        <div class="session-note"><span class="note-icon" aria-hidden="true">✳</span><p><strong>About 10 minutes</strong><br>Your interviewer will ask up to 6 questions and share a helpful summary at the end.</p></div>
+        <p class="error-message" id="setup-error" role="alert" hidden></p>
+        <button class="button button-primary button-full" id="start-button" type="submit">Start practicing <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+    <p class="privacy-note"><span aria-hidden="true">◇</span> Your practice is for learning. Take a breath and do your best.</p>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
